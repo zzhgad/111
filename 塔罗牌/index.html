@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>塔罗牌占卜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- 顶部标题栏 -->
+        <header class="header">
+            <h1 class="title">🔮 塔罗牌占卜</h1>
+            <p class="subtitle">与你的灵魂进行一次对话</p>
+        </header>
+
+        <!-- 主体区域 -->
+        <main class="main-content">
+            <!-- 左侧：聊天区 -->
+            <section class="chat-section" id="chatSection">
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message ai-message">
+                        <div class="message-avatar">🔮</div>
+                        <div class="message-content">
+                            <p>欢迎来到塔罗占卜。我是你的占卜师，请告诉我，你心中有什么困惑或想要探索的问题？</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" id="chatInput" class="chat-input" placeholder="输入你的问题…" />
+                    <button id="sendBtn" class="send-btn">发送</button>
+                </div>
+            </section>
+
+            <!-- 右侧：牌面区 -->
+            <section class="cards-section" id="cardsSection">
+                <div class="cards-header">
+                    <h2 class="cards-title">牌面</h2>
+                    <div class="spread-selector" id="spreadSelector">
+                        <button class="spread-btn" data-spread="single">单张指引</button>
+                        <button class="spread-btn" data-spread="three">三张牌阵</button>
+                        <button class="spread-btn" data-spread="celtic">凯尔特十字</button>
+                    </div>
+                </div>
+                <div class="cards-area" id="cardsArea">
+                    <p class="cards-placeholder">选择牌阵后，卡牌将出现在这里</p>
+                </div>
+                <div class="cards-actions" id="cardsActions" style="display:none;">
+                    <button id="drawBtn" class="action-btn draw-btn">✨ 洗牌抽牌</button>
+                    <button id="revealBtn" class="action-btn reveal-btn" disabled>🔮 翻开卡牌</button>
+                    <button id="resetBtn" class="action-btn reset-btn">🔄 新一轮</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
